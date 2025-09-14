@@ -1,0 +1,32 @@
+pandas
+numpy
+scikit-learn
+torch
+transformers
+spacy
+nltk
+# Multimedia processing
+PyPDF2
+python-docx
+moviepy
+librosa
+SpeechRecognition
+pydub
+opencv-python
+# Web framework
+fastapi
+uvicorn
+streamlit
+# GUI dependencies
+plotly
+# Additional NLP
+datasets
+rouge-score
+sacrebleu
+# Audio/Video processing
+ffmpeg-python
+whisper
+# File handling
+python-magic
+# EXE packaging
+pyinstaller
